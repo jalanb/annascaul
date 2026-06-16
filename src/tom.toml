@@ -1,0 +1,54 @@
+[meta]
+root = "/opt/clones/github/jalanb"
+
+[pysyte]
+dir = "pysyse"
+keywords = ["python library", "paths", "trees", "types", "cli", "streams", "strings", "lists", "hub", "persishells"]
+
+[maco]
+dir = "macos/maco"
+keywords = ["macos", "mac", "apple", "system", "os", "platform"]
+
+[jpm]
+dir = "jpm"
+keywords = ["package manager", "pip", "requirements", "dependencies", "install"]
+
+[copycat]
+dir = "copycats"
+keywords = ["hofstadter", "cognitive science", "analogy", "slipnet", "workspace", "copycat"]
+
+[whyp]
+dir = "whyps"
+keywords = ["type", "which", "shell", "executable", "function", "alias", "command"]
+
+[zatso]
+dir = "zatsos"
+keywords = ["tatsu", "parsing", "grammar", "language", "dsl"]
+
+[bashrc]
+dir = "bashrcs"
+keywords = ["bash", "shell", "dotfiles", "rc", "profile", "aliases", "functions", "environment"]
+
+[groks]
+dir = "groks"
+keywords = ["grok", "understand", "pattern", "regex", "parse"]
+
+[cde]
+dir = "cde"
+keywords = ["cd", "directory", "navigation", "pushd", "popd", "history"]
+
+[clawed]
+dir = "clawdrs"
+keywords = ["claude", "ai", "assistant", "skills", "commands", "clawdr"]
+
+[ackvim]
+dir = "ackvim"
+keywords = ["ack", "vim", "grep", "editor", "search", "find", "edit"]
+
+[pym]
+dir = "pyms"
+keywords = ["parsing", "python", "module", "import"]
+
+[gwts]
+dir = "gwts"
+keywords = ["philosophy"]
